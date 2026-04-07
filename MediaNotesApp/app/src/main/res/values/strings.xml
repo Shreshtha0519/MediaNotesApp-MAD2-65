@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">MediaNotesApp</string>
+    <string name="note_title_hint">Enter note title</string>
+    <string name="note_desc_hint">Enter note description</string>
+    <string name="btn_capture">Capture Image</string>
+    <string name="btn_gallery">Select Image</string>
+    <string name="btn_save">Save Note</string>
+    <string name="btn_view">View Notes</string>
+    <string name="channel_name">Notes Reminder</string>
+    <string name="channel_desc">Periodic reminders to review your notes</string>
+    <string name="notif_title">Notes Reminder</string>
+    <string name="notif_message">Check your notes and stay prepared</string>
+    <string name="shake_msg">Device motion detected</string>
+    <string name="empty_notes">No notes saved yet.\nGo back and add your first note!</string>
+</resources>
